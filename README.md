@@ -34,6 +34,6 @@ Period: 1 January 2016 to 20 February 2021.
 
 ## Files
 - `Electronics_Analysis.xlsx`: the main project file (Data Model and 4 PivotTable sheets)
-- `Electronics_Dashboard.xlsx`: a styled dashboard with key insights (static values)
 - `Data/`: the source CSV files
-- `Requirements/`: the project brief from the instructor- `Dashboard/`: screenshot of the dashboard
+- `Requirements/`: the project brief from the instructor
+- `Dashboard/`: screenshot of the dashboard
